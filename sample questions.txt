@@ -1,0 +1,26 @@
+What are the invoice number, amount, and due date mentioned in 12?
+Is there a delay between the invoice date and the due date in 14? If so, how many days?
+Compare the invoice total and payment terms in 8 — does the customer need to pay before delivery?
+What is the GST number and place of supply mentioned in invoice 5, and do they belong to the same state?
+What service or product is being charged for in 19?
+Who is the beneficiary for the bank account listed in 21?
+Are there any invoice numbers or GSTINs in 10 that are not in the standard format?
+In 7, is the invoice raised by a distributor or the manufacturer? What clues support your answer?
+Does invoice 3 mention advance payment, partial payment, or full payment terms?
+Does invoice 11 have any missing fields like invoice number, amount, or tax?
+Are both the sender and receiver GSTINs present in invoice 17?
+Summarize the entire invoice 13 in 5 bullet points.
+
+
+
+Compare the due dates and amounts in invoices 4 and 9.
+Which has a higher invoice value: invoice 7 or invoice 11?
+Between invoices 2 and 5, which has an earlier bill date and who is the supplier?
+Are the GSTINs in invoices 3 and 10 the same? If yes, what’s the registered name and place of supply?
+Do invoices 6 and 12 belong to the same customer? Compare their customer numbers and addresses.
+Do invoices 1 and 14 use the same payment terms and bank account? List IFSC codes and payment instructions.
+Which of invoices 5, 7, and 8 have full advance payment terms?
+Summarize the invoice numbers, due dates, and total amounts from invoices 1, 2, and 3 in a table.
+Give me the GSTINs, invoice numbers, and vendors from invoices 10 to 15.
+Find if any GSTIN is repeated in invoices 6, 8, and 13. List which invoice each GSTIN belongs to.
+Is there a mismatch in invoice number formats across invoices 4, 5, and 6?
